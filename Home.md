@@ -8,7 +8,7 @@ No OBS. No cloud. No giant QuickTime capture file.
 
 ## Download
 
-**[Download RecBar 1.0.1](https://github.com/pukrvi/RecBar/releases/latest/download/RecBar.dmg)** — macOS 15 or later, Apple Silicon.
+**[Download RecBar 0.1.1](https://github.com/pukrvi/RecBar/releases/latest/download/RecBar.dmg)** — macOS 15 or later, Apple Silicon.
 
 1. Open the downloaded `RecBar.dmg`.
 2. Drag **RecBar** onto the **Applications** folder.
