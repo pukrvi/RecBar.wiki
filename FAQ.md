@@ -50,7 +50,22 @@ That is a system privacy indicator. It appears whenever an app captures the scre
 
 ### Why is the first launch blocked?
 
-The build is ad-hoc signed, not notarized. Right-click the app and choose **Open** the first time. See [[Installation]].
+The build is ad-hoc signed, not notarized. macOS cannot verify it, so it blocks the first launch.
+
+1. Open **Applications** in Finder.
+2. **Right-click RecBar** and choose **Open**.
+3. Click **Open** again.
+
+If macOS does not offer the right-click option, use **System Settings → Privacy & Security → Open Anyway**. Apple's official instructions: [Safely open apps on your Mac](https://support.apple.com/en-us/102445). See [[Installation]] for the full walkthrough.
+
+### How do I update RecBar?
+
+1. Quit RecBar (`⌘Q`).
+2. Download the new DMG.
+3. Open it and drag **RecBar** onto **Applications**.
+4. Choose **Replace** when macOS asks.
+
+Settings and recordings are not touched. They live in `~/Library/Application Support/RecBar/` and `~/Movies/RecBar/`.
 
 ### Does it work on Intel Macs?
 

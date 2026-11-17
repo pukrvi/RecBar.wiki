@@ -2,9 +2,29 @@
 
 ## The app will not open
 
-**"macOS cannot verify that RecBar is free of malware."**
+**"Apple cannot check RecBar for malicious software"** or **"RecBar cannot be opened because the developer cannot be verified."**
 
-The build is ad-hoc signed, not notarized. Right-click **RecBar** in Applications and choose **Open**, then **Open** again. If that option is missing, open **System Settings → Privacy & Security** and click **Open Anyway**. See [[Installation]].
+The build is ad-hoc signed, not notarized. This is expected.
+
+1. Open **Applications** in Finder.
+2. **Right-click RecBar** and choose **Open**.
+3. Click **Open** again in the confirmation dialog.
+
+If macOS does not offer the right-click option:
+
+1. Try to open RecBar once and let macOS block it.
+2. Open **System Settings → Privacy & Security**.
+3. Scroll to the security section and click **Open Anyway**.
+4. Confirm with your password or Touch ID.
+5. Click **Open** in the warning that reappears.
+
+Apple's official instructions: [Safely open apps on your Mac](https://support.apple.com/en-us/102445).
+
+Do not disable Gatekeeper globally. See [[Installation]] for the full walkthrough.
+
+## The app says it is damaged
+
+Download the DMG again and verify the SHA-256 against the release page. If the checksum matches, follow the first-launch steps above. Do not use third-party "fix" tools or disable Gatekeeper.
 
 ## The menu-bar icon is missing
 

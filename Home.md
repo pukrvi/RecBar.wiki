@@ -10,12 +10,16 @@ No OBS. No cloud. No giant QuickTime capture file.
 
 **[Download RecBar 0.1.1](https://github.com/pukrvi/RecBar/releases/latest/download/RecBar.dmg)** — macOS 15 or later, Apple Silicon.
 
-1. Open the downloaded `RecBar.dmg`.
-2. Drag **RecBar** onto the **Applications** folder.
-3. Right-click **RecBar** in Applications and choose **Open** the first time. The build is ad-hoc signed, not notarized.
-4. Grant **Screen Recording**, then click **Relaunch RecBar**.
+1. Quit RecBar first if you are installing an update (`⌘Q`).
+2. Open the downloaded `RecBar.dmg`.
+3. Drag **RecBar** onto the **Applications** folder.
+4. Open **Applications → RecBar**. macOS blocks the first launch because the build is ad-hoc signed, not notarized.
+5. Right-click **RecBar** in Applications and choose **Open**, then **Open** again. If macOS does not offer that, use **System Settings → Privacy & Security → Open Anyway**.
+6. Grant **Screen Recording**, then click **Relaunch RecBar**.
 
-See [[Installation]] for the full walkthrough, including the Gatekeeper step.
+Updating? Install over the existing copy. Settings and recordings are not touched.
+
+Apple's official first-launch instructions: [Safely open apps on your Mac](https://support.apple.com/en-us/102445). See [[Installation]] for the full walkthrough.
 
 ## Screenshots
 

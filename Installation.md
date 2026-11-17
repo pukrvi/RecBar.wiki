@@ -7,6 +7,10 @@
 - Screen Recording permission for RecBar
 - Microphone and Camera permission only if you record them
 
+## Before you install
+
+Installing an update? Quit RecBar first (`⌘Q`). Install over the existing copy. Settings and recordings live outside the app bundle and are not touched.
+
 ## Install from the DMG
 
 1. Download **[RecBar.dmg](https://github.com/pukrvi/RecBar/releases/latest/download/RecBar.dmg)**.
@@ -14,6 +18,7 @@
 3. Drag **RecBar** onto the **Applications** folder.
 4. Eject the disk image.
 5. Open **Applications → RecBar**. RecBar appears in the menu bar, not the Dock.
+6. macOS blocks the first launch because the build is ad-hoc signed, not notarized. Follow **First launch and Gatekeeper** below.
 
 Each release also publishes `RecBar.dmg.sha256`. To verify the download:
 
@@ -25,22 +30,35 @@ Compare the result with the checksum on the release page.
 
 ## First launch and Gatekeeper
 
-The published build is **ad-hoc signed, not notarized**. macOS blocks the first launch and says it cannot verify the app. This is expected.
+The published build is **ad-hoc signed, not notarized**. macOS cannot verify it, so the first launch is blocked. This is expected.
+
+### Option 1: Right-click Open
 
 1. Open **Applications** in Finder.
 2. **Right-click RecBar** and choose **Open**.
 3. Click **Open** again in the confirmation dialog.
 
-If macOS does not offer the right-click option:
+### Option 2: Open Anyway
+
+Use this if macOS does not offer the right-click option, or if the alert only shows **Move to Trash** and **Done**.
 
 1. Try to open RecBar once and let macOS block it.
 2. Open **System Settings → Privacy & Security**.
 3. Scroll to the security section and click **Open Anyway**.
 4. Confirm with your password or Touch ID.
+5. Click **Open** in the warning that reappears.
+
+Apple's official instructions: [Safely open apps on your Mac](https://support.apple.com/en-us/102445).
+
+Do not disable Gatekeeper globally. The **Open Anyway** exception applies only to RecBar.
 
 Keep RecBar in `/Applications`. Moving it later can make macOS ask for Screen Recording permission again.
 
 A Developer ID certificate and notarization would remove this step. The current release does not have one.
+
+### If macOS says RecBar is damaged
+
+Download the DMG again and verify the SHA-256 against the release page. If the checksum matches, follow the steps above. Do not use third-party "fix" tools or disable Gatekeeper.
 
 ## Permissions
 
@@ -68,14 +86,17 @@ macOS asks the first time you record the webcam. Grant access to write the separ
 
 ## Upgrading
 
-1. Download the new DMG.
-2. Open it and drag **RecBar** onto **Applications**.
-3. Choose **Replace** when macOS asks.
+1. Quit RecBar (`⌘Q`).
+2. Download the new DMG.
+3. Open it and drag **RecBar** onto **Applications**.
+4. Choose **Replace** when macOS asks.
 
 Settings and recordings are not touched. They live outside the app bundle:
 
 - Settings: `~/Library/Application Support/RecBar/settings.json`
 - Recordings: `~/Movies/RecBar/`
+
+The stable designated requirement keeps the Screen Recording grant across updates.
 
 ## Uninstall
 
